@@ -6,6 +6,10 @@
 
 :'''Disclaimer''': Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the OCP [http://www.opencompute.org/about/ocp-policies/ OCP Policies] page.  If you have any questions please contact OCP.
 
+
+:For '''Device Manager (DM)''', please refer to this Wiki: [https://www.opencompute.org/w/index.php?title=Hardware_Management/Device_Manager Link]
+
+
 ===Sub-Project Lead===
 
 * [mailto:han.wang@ocproject.net Han Wang] (Meta)
@@ -79,6 +83,14 @@ Regular meetings are held on the 2nd and 4th Tuesday of the month. For meeting l
 
 ==Past Calls - Recordings==
 
+* [https://www.youtube.com/watch?v=GD1vz9ZQqiU Oct 08, 2024]
+* [https://www.youtube.com/watch?v=LkU2Y-ZYO8w Sep 10, 2024]
+* [https://www.youtube.com/watch?v=naYNi_ntNqI Aug 13, 2024]
+* [https://www.youtube.com/watch?v=pLrIhEtTDDE Jul 09, 2024]
+* [https://www.youtube.com/watch?v=G-PORwzWA70 Jun 11, 2024]
+* [https://www.youtube.com/watch?v=U3E2SytQZUM May 14, 2024]
+* [https://www.youtube.com/watch?v=qRcQkFNrjDU Apr 09, 2024]
+* [https://www.youtube.com/watch?v=Fs-EoiWhjiY Feb 13, 2024]
 * [https://www.youtube.com/watch?v=AOzVjyQUAMg January 23, 2024]
 * [https://www.youtube.com/watch?v=dwpJjItVoDI November 14, 2023]
 * [https://www.youtube.com/watch?v=ldu3r0RBnWI September 26, 2023]
