@@ -1,6 +1,4 @@
-:- [https://transcripts.gotomeeting.com/#/s/5f0b2c986c554cd881c994bba9b8f4971c1eb28e0fee3c5d9f6ec0b3cb87b57a November 8th, 2022]
-:- [https://transcripts.gotomeeting.com/#/s/374fd529c6f9a135627ae608f404261ec70da547bdb5fe5c1e31c970c79df22b October 25th, 2022]
-:- [https://transcripts.gotomeeting.com/#/s/694953a35f76685d9008b8b9ea35458df8ac07ff36f8eff421f386e8aabc1597 October 11th, 2022]
+
 :- [https://www.youtube.com/watch?v=thvKmUs1uZs September 27th, 2022]
 :- [https://www.youtube.com/watch?v=SVd-0Sl7PIU September 13th, 2022]
 :- [https://www.youtube.com/watch?v=Ja8T9KYV5_k August 23th, 2022]
