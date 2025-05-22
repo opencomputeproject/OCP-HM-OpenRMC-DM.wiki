@@ -74,6 +74,10 @@ Regular meetings are held on the 4th Tuesday of the month. For meeting logistics
 * [Code contribution](https://github.com/opencomputeproject/Rack-Manager/tree/master/Contrib-Microsoft)
 
 # Meeting Recordings
+* Apr 22, 2025 - [Recording](https://drive.google.com/file/d/1HN5OM9gITB7_X4Fi0wWS2CIfEFZ_sb1b)
+* Mar 25, 2025 - [Recording](https://drive.google.com/file/d/1TOQR5MsVQdksIHjrGx4zkACDjR7Fs1I-)
+* Feb 25, 2025 - [Recording](https://drive.google.com/file/d/1wkXGSpYisEJf5jlNpA3XN7ECmAWxfTm2)
+
 
 * [https://www.youtube.com/watch?v=GD1vz9ZQqiU Oct 08, 2024]
 * [https://www.youtube.com/watch?v=LkU2Y-ZYO8w Sep 10, 2024]
