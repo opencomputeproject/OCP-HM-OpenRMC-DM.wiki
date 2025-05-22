@@ -77,8 +77,8 @@ Regular meetings are held on the 4th Tuesday of the month. For meeting logistics
 * Apr 22, 2025 - [Recording](https://drive.google.com/file/d/1HN5OM9gITB7_X4Fi0wWS2CIfEFZ_sb1b)
 * Mar 25, 2025 - [Recording](https://drive.google.com/file/d/1TOQR5MsVQdksIHjrGx4zkACDjR7Fs1I-)
 * Feb 25, 2025 - [Recording](https://drive.google.com/file/d/1wkXGSpYisEJf5jlNpA3XN7ECmAWxfTm2)
-
-
+* Jan 14, 2025 - [Recording](https://drive.google.com/file/d/1diCkpe30cofYjhLoQMPFz9sXJYulxUBt)
+* Nov 12, 2024 - [Recording](https://drive.google.com/file/d/1-7BIFL9V6wJBGA7lJjzuOEc_ps0vfGEF)
 * [https://www.youtube.com/watch?v=GD1vz9ZQqiU Oct 08, 2024]
 * [https://www.youtube.com/watch?v=LkU2Y-ZYO8w Sep 10, 2024]
 * [https://www.youtube.com/watch?v=naYNi_ntNqI Aug 13, 2024]
