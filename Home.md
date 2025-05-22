@@ -20,8 +20,11 @@ For '''Device Manager (DM)''', please refer to this Wiki: [https://www.opencompu
    * DM - OCP-HWmgt-Device-Manager@OCP-All.groups.io
 * Attend the OpenRMC-DM meetings
 * Provide feedback and comments to working documents
+* Contribute to the repositories
+    * [DM repository](https://github.com/opencomputeproject/HWMgmt-DeviceMgr-DeviceManager)
+    * [PSME](https://github.com/opencomputeproject/HWMgmt-DeviceMgr-PSME)
 
-===Project Calls===
+## Meetings
 
 Regular meetings are held on the 4th Tuesday of the month. For meeting logistics, see the calendar at the bottom of the [OpenRMC-DM webpage](https://www.opencompute.org/projects/openrmc-dm).
 
@@ -44,7 +47,7 @@ Regular meetings are held on the 4th Tuesday of the month. For meeting logistics
 
 # Presentations and Other Documents
 
-### External Presentations===
+### External Presentations
 
 * [Adding Redfish to Device Manager](https://drive.google.com/file/d/1aVPWcXrSvKfiXsyZMJUTr3H8ZrXeDAps) - 2022 OCP Global Summit
 * [OpenRMC Update](https://drive.google.com/file/d/1wLE_s6dmTLKmWUuiC8rLuem1MXpHKhfj) - 2020 OCP Global Summit
@@ -54,8 +57,9 @@ Regular meetings are held on the 4th Tuesday of the month. For meeting logistics
 
 # Company Contributions
 
+At start of the subproject, several companies contributed their rack manager implementation.  These contributions are recognized below.
 
-## Inspur Contribution
+## Inspur
 
 * [OpenRMC Hardware](https://drive.google.com/file/d/1Ngtj6jBClkVzG5rkstkziFYK6wiZ6g1i) - 2020
 * [Overview presentation of Inspur Rack Manager](https://drive.google.com/file/d/1LScl_BYTKQrLtLBMlRNbYRfbYF3JA1fa)
@@ -63,12 +67,12 @@ Regular meetings are held on the 4th Tuesday of the month. For meeting logistics
 * [Demo video of Inspur OpenRMC GUI](https://drive.google.com/file/d/1EWciChEdPchyl6Bsgmo2Du1HUJcVkRxr) - 2019
 * [Code contribution](https://github.com/opencomputeproject/Rack-Manager/tree/master/Contrib-Inspur)
 
-## Intel Contribution
+## Intel
 
 * [Intel's Rack Management Module (RMM) API Specification](https://www.intel.com/content/dam/www/public/us/en/documents/guides/rmm-api-spec-v2-3.pdf) - 2019
 * [Code contribution](https://github.com/opencomputeproject/Rack-Manager/tree/master/Contrib-Intel/RSD-PSME-RMM)
 
-## Microsoft Contribution
+## Microsoft
 
 * [Microsoft's Rack Manager presentation](https://drive.google.com/file/d/1cU7D-hehZ4EIzxXyMBoKGIqUPd7RIeCy) - Jan 2019
 * [Code contribution](https://github.com/opencomputeproject/Rack-Manager/tree/master/Contrib-Microsoft)
@@ -79,16 +83,16 @@ Regular meetings are held on the 4th Tuesday of the month. For meeting logistics
 * Feb 25, 2025 - [Recording](https://drive.google.com/file/d/1wkXGSpYisEJf5jlNpA3XN7ECmAWxfTm2)
 * Jan 14, 2025 - [Recording](https://drive.google.com/file/d/1diCkpe30cofYjhLoQMPFz9sXJYulxUBt)
 * Nov 12, 2024 - [Recording](https://drive.google.com/file/d/1-7BIFL9V6wJBGA7lJjzuOEc_ps0vfGEF)
-* [https://www.youtube.com/watch?v=GD1vz9ZQqiU Oct 08, 2024]
-* [https://www.youtube.com/watch?v=LkU2Y-ZYO8w Sep 10, 2024]
-* [https://www.youtube.com/watch?v=naYNi_ntNqI Aug 13, 2024]
-* [https://www.youtube.com/watch?v=pLrIhEtTDDE Jul 09, 2024]
-* [https://www.youtube.com/watch?v=G-PORwzWA70 Jun 11, 2024]
-* [https://www.youtube.com/watch?v=U3E2SytQZUM May 14, 2024]
-* [https://www.youtube.com/watch?v=qRcQkFNrjDU Apr 09, 2024]
-* [https://www.youtube.com/watch?v=Fs-EoiWhjiY Feb 13, 2024]
-* [https://www.youtube.com/watch?v=AOzVjyQUAMg January 23, 2024]
-* [https://www.youtube.com/watch?v=dwpJjItVoDI November 14, 2023]
-* [https://www.youtube.com/watch?v=ldu3r0RBnWI September 26, 2023]
+* Oct 08, 2024 - [Recording](https://www.youtube.com/watch?v=GD1vz9ZQqiU)
+* Sep 10, 2024 - [Recording](https://www.youtube.com/watch?v=LkU2Y-ZYO8w)
+* Aug 13, 2024 - [Recording](https://www.youtube.com/watch?v=naYNi_ntNqI)
+* Jul 09, 2024 - [Recording](https://www.youtube.com/watch?v=pLrIhEtTDDE)
+* Jun 11, 2024 - [Recording](https://www.youtube.com/watch?v=G-PORwzWA70)
+* May 14, 2024 - [Recording](https://www.youtube.com/watch?v=U3E2SytQZUM)
+* Apr 09, 2024 - [Recording](https://www.youtube.com/watch?v=qRcQkFNrjDU)
+* Feb 13, 2024 - [Recording](https://www.youtube.com/watch?v=Fs-EoiWhjiY)
+* Jan 23, 2024 - [Recording](https://www.youtube.com/watch?v=AOzVjyQUAMg)
+* Nov 14, 2023 - [Recording](https://www.youtube.com/watch?v=dwpJjItVoDI)
+* Sep 26, 2023 - [Recording](https://www.youtube.com/watch?v=ldu3r0RBnWI)
 
 [Recording Archive (2017-2022)](https://github.com/opencomputeproject/OCP-HM-OpenRMC-DM/wiki/Recording-Archive)
