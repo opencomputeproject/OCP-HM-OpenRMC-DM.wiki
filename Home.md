@@ -20,9 +20,12 @@ For '''Device Manager (DM)''', please refer to this Wiki: [https://www.opencompu
    * DM - OCP-HWmgt-Device-Manager@OCP-All.groups.io
 * Attend the OpenRMC-DM meetings
 * Provide feedback and comments to working documents
-* Contribute to the repositories
-    * [DM repository](https://github.com/opencomputeproject/HWMgmt-DeviceMgr-DeviceManager)
-    * [PSME](https://github.com/opencomputeproject/HWMgmt-DeviceMgr-PSME)
+* Contribute to the rack manager implementation - [DM repository](https://github.com/opencomputeproject/HWMgmt-DeviceMgr-DeviceManager)
+    * Conforms to OpenRMC Profile v1.1
+    * Implemented in Go (GoLang)
+* Contribute to the Redfish software agent implementation - [PSME repository](https://github.com/opencomputeproject/HWMgmt-DeviceMgr-PSME)
+    * Conforms to Baseline Profile v1.0
+    * Implemented in C++
 
 ## Meetings
 
@@ -96,4 +99,4 @@ At start of the subproject, several companies contributed their rack manager imp
 * Sep 26, 2023 - [Recording](https://www.youtube.com/watch?v=ldu3r0RBnWI)
 
 [Recording Archive (2017-2022)](https://github.com/opencomputeproject/OCP-HM-OpenRMC-DM/wiki/Recording-Archive)
-[DM Recording Archive](https://github.com/opencomputeproject/OCP-HM-OpenRMC-DM/wiki/DM-Recordings-Archive)
+[DM Recording Archive (2021-2022)](https://github.com/opencomputeproject/OCP-HM-OpenRMC-DM/wiki/DM-Recordings-Archive)
