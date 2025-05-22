@@ -44,7 +44,7 @@ Regular meetings are held on the 4th Tuesday of the month. For meeting logistics
 
 ## Working Documents
 
-* Use Cases
+* [OpenRMC Use Cases](https://docs.google.com/presentation/d/1BCNLc_A0NM_gxp0wAkZtmmU1YDzbbisg)
 * Usage Guide for OpenRMC API v1.2
 * [2019 OpenRMC project overview presentation](https://drive.google.com/file/d/1XTMYmLzXj3NvupEOvqqKS4W2lZ9udyOe) 
 
