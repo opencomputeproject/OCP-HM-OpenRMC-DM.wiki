@@ -8,7 +8,7 @@ This Project is open to the public and we welcome all those who would like to be
 
 For '''Device Manager (DM)''', please refer to this Wiki: [https://www.opencompute.org/w/index.php?title=Hardware_Management/Device_Manager Link]
 
-## Sub-Project Lead
+## Co-Leads
 
 * Han Wang (Meta)
 * Brian Vandecoevering (AMI)
@@ -70,13 +70,8 @@ Regular meetings are held on the 4th Tuesday of the month. For meeting logistics
 
 ## Microsoft Contribution
 
-* [https://drive.google.com/file/d/1cU7D-hehZ4EIzxXyMBoKGIqUPd7RIeCy Microsoft's Rack Manager presentation (Jan 2019)]
-* [https://github.com/opencomputeproject/Rack-Manager/tree/master/Contrib-Microsoft Code contribution]
-
-## Wiwynn Contribution
-
-* [https://drive.google.com/file/d/1R0dv-Zt3jSP57Gvg3qdPP6OgoQxDRjql Wiwynn OpenRMC Dev-kit proposal (Oct 2019)]
-* [https://drive.google.com/file/d/15k6am-kY19wJmGfAMD12I-88pxxZOcaI Block Diagram of Dev-kit (Oct 2019)]
+* [Microsoft's Rack Manager presentation](https://drive.google.com/file/d/1cU7D-hehZ4EIzxXyMBoKGIqUPd7RIeCy) - Jan 2019
+* [Code contribution](https://github.com/opencomputeproject/Rack-Manager/tree/master/Contrib-Microsoft)
 
 # Meeting Recordings
 
