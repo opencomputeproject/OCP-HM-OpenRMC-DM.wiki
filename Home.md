@@ -10,79 +10,75 @@ For '''Device Manager (DM)''', please refer to this Wiki: [https://www.opencompu
 
 ## Sub-Project Lead
 
-* Han Wang (Meta) [mail](han.wang@ocproject.net)
+* Han Wang (Meta)
 * Brian Vandecoevering (AMI)
 
-## Get Involved==
-
-Get involved with OpenRMC-DM by:
+## Get Involved
 
 * Participate in the discussion on the mailing lists:
-   * OpenRMC - OpenRMC@OCP-All.groups.io''' ([https://ocp-all.groups.io/g/OpenRMC Mailing List Info])
+   * OpenRMC - OpenRMC@OCP-All.groups.io
    * DM - OCP-HWmgt-Device-Manager@OCP-All.groups.io
 * Attend the OpenRMC-DM meetings
 * Provide feedback and comments to working documents
 
 ===Project Calls===
 
-Regular meetings are held on the 2nd and 4th Tuesday of the month. For meeting logistics, see the calendar at the bottom of the  [https://www.opencompute.org/projects/hardware-management Hardware Mgmt Project webpage].
+Regular meetings are held on the 4th Tuesday of the month. For meeting logistics, see the calendar at the bottom of the [OpenRMC-DM webpage](https://www.opencompute.org/projects/openrmc-dm).
 
-* [https://docs.google.com/document/d/1jtuQt90Z0uzcDO7hF4baM_wxUcPOchzkTd-71KqNwCE/edit?usp=sharing Agenda and Consolidated Minutes]
+* [Agenda and Minutes](https://docs.google.com/document/d/1jtuQt90Z0uzcDO7hF4baM_wxUcPOchzkTd-71KqNwCE)
 * Recording of past calls are available at the bottom of this wiki page
 
-==IC Approved Contributions==
+# Documents
 
-* Usage Guide and Requirements for OpenRMC Northbound API v1.0.0 (June 2021, [https://www.opencompute.org/documents/openrmc-1-0-0-usageguide-final-b-1-pdf link])
-* Profile for OpenRMC v1.0.1 (Jan 2022, [https://github.com/opencomputeproject/HWMgmt-OCP-Profiles link])
-* Inspur OpenRMC Hardware/Firmware bundle - Click "Available Design Collateral". (Jan 2021, [https://www.opencompute.org/contributions?refinementList%5Bcontributor%5D%5B0%5D=Inspur&refinementList%5Bproject%5D%5B0%5D=Hardware%20Management%20%3E%20OpenRMC&refinementList%5Baccept_year%5D%5B0%5D=2020&configure%5BfacetFilters%5D%5B0%5D=archived%3Afalse])
-* (obsolete) OpenRMC Design Specification v1.0.0 (Oct 2020, [https://www.opencompute.org/documents/openrmc-design-specification-v1-0-1-pdf link])
+## Contributions
 
-==Working Documents==
+* Usage Guide and Requirements for OpenRMC v1.1 (2023) [link](https://www.opencompute.org/documents/openrmc-usageguide-r1-1-draft0-6-1-1-pdf)
+* Usage Guide and Requirements for OpenRMC v1.0.0 (2021) [link](https://www.opencompute.org/documents/openrmc-1-0-0-usageguide-final-b-1-pdf)
+* OpenRMC Design Specification v1.0.0 (Oct 2020) [link](https://www.opencompute.org/documents/openrmc-design-specification-v1-0-1-pdf)
 
-* Usage Guide for OpenRMC API v1.1.0, draft 0.6 (May 2023, [https://drive.google.com/file/d/1tK-DS8BUAFRXrcVSje3XsIaRyYsnn_ju/view link])
-* Draft OpenRMC v1.1 profile (Mar 2022, [https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/tree/master/RackManager link]) File comments as Github issues against the pull request
+## Working Documents
 
-==Presentations and Other Documents==
+* Use Cases
+* Usage Guide for OpenRMC API v1.2
+* [2019 OpenRMC project overview presentation](https://drive.google.com/file/d/1XTMYmLzXj3NvupEOvqqKS4W2lZ9udyOe) 
 
-===External Presentations===
+# Presentations and Other Documents
 
-* "Adding Redfish to Device Manager" (OCP Global Summit 2022, [https://drive.google.com/file/d/1aVPWcXrSvKfiXsyZMJUTr3H8ZrXeDAps link])
-* "OpenRMC Update" (OCP Global Summit, Mar 2020, [https://drive.google.com/file/d/1wLE_s6dmTLKmWUuiC8rLuem1MXpHKhfj link])
-* "Open Rack Management Controller Subproject" (OCP Regional Summit, Sept 2019, [https://drive.google.com/file/d/1tOHMkFI79cu9k8aSvK5ZXGnWSK21Mr2l link])
-* "OpenRMC Subproject" (OCP Global Summmit, Mar 2019, [https://drive.google.com/file/d/1nPFCYYxGmnwkJnE-9ZziLsPI8leyIyWF link])
+### External Presentations===
 
-===Internal Documents===
+* [Adding Redfish to Device Manager](https://drive.google.com/file/d/1aVPWcXrSvKfiXsyZMJUTr3H8ZrXeDAps) - 2022 OCP Global Summit
+* [OpenRMC Update](https://drive.google.com/file/d/1wLE_s6dmTLKmWUuiC8rLuem1MXpHKhfj) - 2020 OCP Global Summit
+* [Open Rack Management Controller Subproject](https://drive.google.com/file/d/1tOHMkFI79cu9k8aSvK5ZXGnWSK21Mr2l) - 2019 OCP Regional Summit
+* [OpenRMC Subproject](https://drive.google.com/file/d/1nPFCYYxGmnwkJnE-9ZziLsPI8leyIyWF) - 2019 OCP Global Summit
+* [Inspur RMC Solution Facilitates Datacenter Management"](https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/d0853afde562b53c96929e6fd5a260e3bd7a422f.pdf) - 2019 OCP Regional Summit
 
-* [https://docs.google.com/document/d/1jZmQhpQXBefrfRp6TDRThzOPVregmR_3okrqfwT5wWc OpenRMC-DM Merge logistics]
-* [https://drive.google.com/file/d/1fFzggzTibUTm6kOEexoZmNpJlK3dglel/edit Directional Change for OpenRMC repository (Oct 2019)]
-* [https://drive.google.com/file/d/1XTMYmLzXj3NvupEOvqqKS4W2lZ9udyOe 2019 OpenRMC project overview presentation (Jan 2019)]
+# Company Contributions
 
-===Inspur Contribution===
 
-* Inspur OpenRMC Hardware/Firmware bundle - Click "Available Design Collateral". (Jan 2021, [https://www.opencompute.org/contributions?refinementList%5Bcontributor%5D%5B0%5D=Inspur&refinementList%5Bproject%5D%5B0%5D=Hardware%20Management%20%3E%20OpenRMC&refinementList%5Baccept_year%5D%5B0%5D=2020&configure%5BfacetFilters%5D%5B0%5D=archived%3Afalse])
-* [https://drive.google.com/file/d/1Ngtj6jBClkVzG5rkstkziFYK6wiZ6g1i OpenRMC Hardware (Jan 2020)]
-* [https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/d0853afde562b53c96929e6fd5a260e3bd7a422f.pdf "Inspur RMC Solution Facilitates Datacenter Management" (Sept 2019, OCP Regional Summit)]
-* [https://drive.google.com/file/d/1LScl_BYTKQrLtLBMlRNbYRfbYF3JA1fa Overview presentation of Inspur Rack Manager]
-* [https://drive.google.com/file/d/1wIRTXTKp4NkqVu1hhLV0rmVJ-WjLoNaK Overview presentation of Inspur OpenRMC code contribution (July 2019)]
-* [https://drive.google.com/file/d/1EWciChEdPchyl6Bsgmo2Du1HUJcVkRxr Demo video of Inspur OpenRMC GUI (July 2019)]
-* [https://github.com/opencomputeproject/Rack-Manager/tree/master/Contrib-Inspur Code contribution]
+## Inspur Contribution
 
-===Intel Contribution===
+* [OpenRMC Hardware](https://drive.google.com/file/d/1Ngtj6jBClkVzG5rkstkziFYK6wiZ6g1i) - 2020
+* [Overview presentation of Inspur Rack Manager](https://drive.google.com/file/d/1LScl_BYTKQrLtLBMlRNbYRfbYF3JA1fa)
+* [Overview presentation of Inspur OpenRMC code contribution](https://drive.google.com/file/d/1wIRTXTKp4NkqVu1hhLV0rmVJ-WjLoNaK) - 2019
+* [Demo video of Inspur OpenRMC GUI](https://drive.google.com/file/d/1EWciChEdPchyl6Bsgmo2Du1HUJcVkRxr) - 2019
+* [Code contribution](https://github.com/opencomputeproject/Rack-Manager/tree/master/Contrib-Inspur)
 
-* [https://www.intel.com/content/dam/www/public/us/en/documents/guides/rmm-api-spec-v2-3.pdf Intel's Rack Management Module (RMM) API Specification (March 2019)]
-* [https://github.com/opencomputeproject/Rack-Manager/tree/master/Contrib-Intel/RSD-PSME-RMM Code contribution]
+## Intel Contribution
 
-===Microsoft Contribution===
+* [Intel's Rack Management Module (RMM) API Specification](https://www.intel.com/content/dam/www/public/us/en/documents/guides/rmm-api-spec-v2-3.pdf) - 2019
+* [Code contribution](https://github.com/opencomputeproject/Rack-Manager/tree/master/Contrib-Intel/RSD-PSME-RMM)
+
+## Microsoft Contribution
 
 * [https://drive.google.com/file/d/1cU7D-hehZ4EIzxXyMBoKGIqUPd7RIeCy Microsoft's Rack Manager presentation (Jan 2019)]
 * [https://github.com/opencomputeproject/Rack-Manager/tree/master/Contrib-Microsoft Code contribution]
 
-===Wiwynn Contribution===
+## Wiwynn Contribution
 
 * [https://drive.google.com/file/d/1R0dv-Zt3jSP57Gvg3qdPP6OgoQxDRjql Wiwynn OpenRMC Dev-kit proposal (Oct 2019)]
 * [https://drive.google.com/file/d/15k6am-kY19wJmGfAMD12I-88pxxZOcaI Block Diagram of Dev-kit (Oct 2019)]
 
-==Past Calls - Recordings==
+# Meeting Recordings
 
 * [https://www.youtube.com/watch?v=GD1vz9ZQqiU Oct 08, 2024]
 * [https://www.youtube.com/watch?v=LkU2Y-ZYO8w Sep 10, 2024]
