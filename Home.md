@@ -90,9 +90,5 @@ Regular meetings are held on the 4th Tuesday of the month. For meeting logistics
 * [https://www.youtube.com/watch?v=AOzVjyQUAMg January 23, 2024]
 * [https://www.youtube.com/watch?v=dwpJjItVoDI November 14, 2023]
 * [https://www.youtube.com/watch?v=ldu3r0RBnWI September 26, 2023]
-* [https://www.youtube.com/watch?v=Ja8T9KYV5_k August 23th, 2022]  ([https://drive.google.com/file/d/1d76hOJUYl0p4_euan4uf2Rfc1m3zr9xi Usage Guide for OpenRMC 1.1])
-* March 15th, 2022 - No Call
-* [https://www.youtube.com/watch?v=QBSOZ_cTH-I February 15th, 2022]
-* [https://www.youtube.com/watch?v=_PMCG1aS0W0 January 18th, 2022]
 
-[Recording Archive]
+[Recording Archive (2017-2022)](https://github.com/opencomputeproject/OCP-HM-OpenRMC-DM/wiki/Recording-Archive)
