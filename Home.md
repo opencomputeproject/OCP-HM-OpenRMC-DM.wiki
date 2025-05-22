@@ -96,3 +96,4 @@ At start of the subproject, several companies contributed their rack manager imp
 * Sep 26, 2023 - [Recording](https://www.youtube.com/watch?v=ldu3r0RBnWI)
 
 [Recording Archive (2017-2022)](https://github.com/opencomputeproject/OCP-HM-OpenRMC-DM/wiki/Recording-Archive)
+[DM Recording Archive](https://github.com/opencomputeproject/OCP-HM-OpenRMC-DM/wiki/DM-Recordings-Archive)
