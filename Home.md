@@ -1,25 +1,26 @@
-==Welcome==
+# Welcome
 
-:Welcome to the OCP '''OpenRMC''' Subproject. This subproject specifies the northbound manageability interface for a rack manager.
+Welcome to the OCP OpenRMC-DM Subproject. This subproject specifies the northbound manageability interface for a rack manager.
 
-:This Project is open to the public and we welcome all those who would like to be involved.
+This Project is open to the public and we welcome all those who would like to be involved.
 
-:'''Disclaimer''': Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the OCP [http://www.opencompute.org/about/ocp-policies/ OCP Policies] page.  If you have any questions please contact OCP.
+**Disclaimer**: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the [OCP Policies](http://www.opencompute.org/about/ocp-policies) page.  If you have any questions please contact OCP.
 
+For '''Device Manager (DM)''', please refer to this Wiki: [https://www.opencompute.org/w/index.php?title=Hardware_Management/Device_Manager Link]
 
-:For '''Device Manager (DM)''', please refer to this Wiki: [https://www.opencompute.org/w/index.php?title=Hardware_Management/Device_Manager Link]
+## Sub-Project Lead
 
+* Han Wang (Meta) [mail](han.wang@ocproject.net)
+* Brian Vandecoevering (AMI)
 
-===Sub-Project Lead===
+## Get Involved==
 
-* [mailto:han.wang@ocproject.net Han Wang] (Meta)
+Get involved with OpenRMC-DM by:
 
-==Get Involved==
-
-If you interested in get involved with OpenRMC:
-
-* Participate in the discussion, mailing list: '''OpenRMC@OCP-All.groups.io''' ([https://ocp-all.groups.io/g/OpenRMC Mailing List Info])
-* Attend the OpenRMC meetings
+* Participate in the discussion on the mailing lists:
+   * OpenRMC - OpenRMC@OCP-All.groups.io''' ([https://ocp-all.groups.io/g/OpenRMC Mailing List Info])
+   * DM - OCP-HWmgt-Device-Manager@OCP-All.groups.io
+* Attend the OpenRMC-DM meetings
 * Provide feedback and comments to working documents
 
 ===Project Calls===
