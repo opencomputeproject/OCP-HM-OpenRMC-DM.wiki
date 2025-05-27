@@ -47,7 +47,7 @@ Regular meetings are held on the 4th Tuesday of the month. For meeting logistics
 * [OpenRMC Use Cases](https://docs.google.com/presentation/d/1BCNLc_A0NM_gxp0wAkZtmmU1YDzbbisg)
 * [Usage Guide for OpenRMC API v1.2](https://drive.google.com/file/d/1_p-hdei6EBw9NFqVZ4syl8BfmMUaL8wZ) - [Markdown source](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/tree/master/RackManager)
 
-## Open Source
+## Open Source Repositories
 
 * [Rack Manager](https://github.com/opencomputeproject/HWMgmt-DeviceMgr-DeviceManager)
    * Written in Go
