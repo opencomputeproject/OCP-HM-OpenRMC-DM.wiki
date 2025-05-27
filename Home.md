@@ -61,6 +61,7 @@ Regular meetings are held on the 4th Tuesday of the month. For meeting logistics
 
 ### External Presentations
 
+* OCP Rack Manager - interface spec and implementation - [Recording](https://www.youtube.com/watch?v=lfbCHr4qy8o), [Slides](https://drive.google.com/file/d/1HXVAmOMQkalmt1pT2U4ORe-zl-yRUsjB/view) - 2023 OCP Global Summit
 * [Adding Redfish to Device Manager](https://drive.google.com/file/d/1aVPWcXrSvKfiXsyZMJUTr3H8ZrXeDAps) - 2022 OCP Global Summit
 * [OpenRMC Update](https://drive.google.com/file/d/1wLE_s6dmTLKmWUuiC8rLuem1MXpHKhfj) - 2020 OCP Global Summit
 * [Open Rack Management Controller Subproject](https://drive.google.com/file/d/1tOHMkFI79cu9k8aSvK5ZXGnWSK21Mr2l) - 2019 OCP Regional Summit
