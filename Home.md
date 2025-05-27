@@ -45,8 +45,7 @@ Regular meetings are held on the 4th Tuesday of the month. For meeting logistics
 ## Working Documents
 
 * [OpenRMC Use Cases](https://docs.google.com/presentation/d/1BCNLc_A0NM_gxp0wAkZtmmU1YDzbbisg)
-* Usage Guide for OpenRMC API v1.2
-* [2019 OpenRMC project overview presentation](https://drive.google.com/file/d/1XTMYmLzXj3NvupEOvqqKS4W2lZ9udyOe) 
+* [Usage Guide for OpenRMC API v1.2](https://drive.google.com/file/d/1_p-hdei6EBw9NFqVZ4syl8BfmMUaL8wZ)
 
 # Presentations and Other Documents
 
@@ -57,10 +56,11 @@ Regular meetings are held on the 4th Tuesday of the month. For meeting logistics
 * [Open Rack Management Controller Subproject](https://drive.google.com/file/d/1tOHMkFI79cu9k8aSvK5ZXGnWSK21Mr2l) - 2019 OCP Regional Summit
 * [OpenRMC Subproject](https://drive.google.com/file/d/1nPFCYYxGmnwkJnE-9ZziLsPI8leyIyWF) - 2019 OCP Global Summit
 * [Inspur RMC Solution Facilitates Datacenter Management"](https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/d0853afde562b53c96929e6fd5a260e3bd7a422f.pdf) - 2019 OCP Regional Summit
+* [OpenRMC project overview presentation](https://drive.google.com/file/d/1XTMYmLzXj3NvupEOvqqKS4W2lZ9udyOe) - 2019
 
 # Company Contributions
 
-At start of the subproject, several companies contributed their rack manager implementation.  These contributions are recognized below.
+When the subproject started in 2017, several companies contributed their rack manager implementations.  These contributions are recognized below.
 
 ## Inspur
 
