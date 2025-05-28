@@ -93,7 +93,7 @@ When the subproject started in 2017, several companies contributed their rack ma
 * [Code contribution](https://github.com/opencomputeproject/Rack-Manager/tree/master/Contrib-Microsoft)
 
 # Meeting Recordings
-* May 27, 2025 - [Recording](https://drive.google.com/file/d/13o-jSKgPo5CeRgNdGHrOQyZ7YXMXI0V-)
+* May 27, 2025 - [Recording](https://drive.google.com/file/d/13o-jSKgPo5CeRgNdGHrOQyZ7YXMXI0V-) - [BMC Aggregation Models](https://docs.google.com/document/d/1sfxKvOBfYoroc8UTAY0JINKMtr44al2x)
 * Apr 22, 2025 - [Recording](https://drive.google.com/file/d/1HN5OM9gITB7_X4Fi0wWS2CIfEFZ_sb1b)
 * Mar 25, 2025 - [Recording](https://drive.google.com/file/d/1TOQR5MsVQdksIHjrGx4zkACDjR7Fs1I-)
 * Feb 25, 2025 - [Recording](https://drive.google.com/file/d/1wkXGSpYisEJf5jlNpA3XN7ECmAWxfTm2)
