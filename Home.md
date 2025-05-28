@@ -44,6 +44,7 @@ Regular meetings are held on the 4th Tuesday of the month. For meeting logistics
 
 ## Working Documents
 
+* [BMC Aggregation Models](https://docs.google.com/document/d/1sfxKvOBfYoroc8UTAY0JINKMtr44al2x)
 * [OpenRMC Use Cases](https://docs.google.com/presentation/d/1BCNLc_A0NM_gxp0wAkZtmmU1YDzbbisg)
 * [Usage Guide for OpenRMC API v1.2](https://drive.google.com/file/d/1_p-hdei6EBw9NFqVZ4syl8BfmMUaL8wZ) - [Markdown source](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/tree/master/RackManager)
 
@@ -91,7 +92,8 @@ When the subproject started in 2017, several companies contributed their rack ma
 * [Microsoft's Rack Manager presentation](https://drive.google.com/file/d/1cU7D-hehZ4EIzxXyMBoKGIqUPd7RIeCy) - Jan 2019
 * [Code contribution](https://github.com/opencomputeproject/Rack-Manager/tree/master/Contrib-Microsoft)
 
-# Meeting Recordings
+# Meeting Recordings\
+* May 27, 2025 - [Recording](https://drive.google.com/file/d/13o-jSKgPo5CeRgNdGHrOQyZ7YXMXI0V-)
 * Apr 22, 2025 - [Recording](https://drive.google.com/file/d/1HN5OM9gITB7_X4Fi0wWS2CIfEFZ_sb1b)
 * Mar 25, 2025 - [Recording](https://drive.google.com/file/d/1TOQR5MsVQdksIHjrGx4zkACDjR7Fs1I-)
 * Feb 25, 2025 - [Recording](https://drive.google.com/file/d/1wkXGSpYisEJf5jlNpA3XN7ECmAWxfTm2)
