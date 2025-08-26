@@ -50,13 +50,16 @@ Regular meetings are held on the 4th Tuesday of the month. For meeting logistics
 
 ## Open Source Repositories
 
+* [Rack Manager Manageability Interface](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/tree/master/RackManager)
+   * Usage Guide in PDF and Markdown
+   * OpenRMC Profiles drafts
 * [Rack Manager](https://github.com/opencomputeproject/HWMgmt-DeviceMgr-DeviceManager)
-   * Written in Go
    * Conforms to OpenRMC Profile v1.1
+   * Written in Go
 * [Redfish Service Agent](https://github.com/opencomputeproject/HWMgmt-DeviceMgr-PSME)
-   * Written in C++
-   * Execs on Linux
+   * Execs on Open Network Linux (ONL)
    * Conforms to Baseline Profile v1.0
+   * Written in C++
 
 # Presentations and Other Documents
 
