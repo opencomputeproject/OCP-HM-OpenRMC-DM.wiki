@@ -47,6 +47,7 @@ Regular meetings are held on the 4th Tuesday of the month. For meeting logistics
 * [BMC Aggregation Models](https://docs.google.com/document/d/1sfxKvOBfYoroc8UTAY0JINKMtr44al2x)
 * [OpenRMC Use Cases](https://docs.google.com/presentation/d/1BCNLc_A0NM_gxp0wAkZtmmU1YDzbbisg)
 * [Usage Guide for OpenRMC API v1.2](https://drive.google.com/file/d/1_p-hdei6EBw9NFqVZ4syl8BfmMUaL8wZ) - [Markdown source](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/tree/master/RackManager)
+* [Usage Guide for OpenRMC API v1.3] - [Markdown source](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/tree/master/RackManager)
 
 ## Open Source Repositories
 
