@@ -47,7 +47,7 @@ Regular meetings are held on the 4th Tuesday of the month. For meeting logistics
 * [BMC Aggregation Models](https://docs.google.com/document/d/1sfxKvOBfYoroc8UTAY0JINKMtr44al2x)
 * [OpenRMC Use Cases](https://docs.google.com/presentation/d/1BCNLc_A0NM_gxp0wAkZtmmU1YDzbbisg)
 * [Usage Guide for OpenRMC API v1.2](https://drive.google.com/file/d/1_p-hdei6EBw9NFqVZ4syl8BfmMUaL8wZ) - [Markdown source](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/tree/master/RackManager)
-* [Usage Guide for OpenRMC API v1.3] - [Markdown source](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/tree/master/RackManager)
+* [Usage Guide for OpenRMC API v1.3](https://drive.google.com/file/d/1FgFEwGi7CJ37X7bPxClqdJSFZ7mrj2tj/view?usp=drive_link) - [Markdown source](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/tree/master/RackManager)
 
 ## Open Source Repositories
 
@@ -97,6 +97,7 @@ When the subproject started in 2017, several companies contributed their rack ma
 * [Code contribution](https://github.com/opencomputeproject/Rack-Manager/tree/master/Contrib-Microsoft)
 
 # Meeting Recordings
+* Dec 9, 2025 - [Recording](https://drive.google.com/file/d/12X2fe9qbTmKG3h1XOey4ZllgkxbC7mri/view?usp=drive_link)
 * Oct 28, 2025 - [Recording](https://www.youtube.com/watch?v=pjFcyXmXeb8)
 * Sep 23, 2025 - [Recording](https://www.youtube.com/watch?v=G_lFiZx5Ixw)
 * Aug 26, 2025 - [Recording](https://www.youtube.com/watch?v=8RMz0hJbf4o)
