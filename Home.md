@@ -44,9 +44,8 @@ Regular meetings are held on the 4th Tuesday of the month. For meeting logistics
 
 ## Working Documents
 
-* [OpenRMC Charter Expansion Doc](https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1qa7ihSwfe8uC0N6owTRt5RSo9ar0AbO2%2Fedit%3Fusp%3Dsharing%26ouid%3D109533552510366184560%26rtpof%3Dtrue%26sd%3Dtrue&data=05%7C02%7CBrianV%40ami.com%7Ce701f1bac7994044be3608de83acbb81%7C27e97857e15f486cb58e86c2b3040f93%7C1%7C0%7C639092975078486673%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=YFscriSrYex8ssXjdygZqwo4aApMkPTp6reSM%2BfHpwY%3D&reserved=0)
-* [OpenRMC Charter Expansion Presentation](https%3A%2F%2Fdocs.google.com%2Fpresentation%2Fd%2F1GWm3Icw5kZCKG7qjwcLPnQzC3cVaCpWwmOoz6x9X8rI%2Fedit%3Fusp%3Dsharing&data=05%7C02%7CBrianV%40ami.com%7Ce701f1bac7994044be3608de83acbb81%7C27e97857e15f486cb58e86c2b3040f93%7C1%7C0%7C639092975078527682%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=z1z9YedxLz46hwkMuqUT%2FfGk56iM7WO1%2FirRRBR4oTQ%3D&reserved=0)
-* [BMC Aggregation Models](https://docs.google.com/document/d/1sfxKvOBfYoroc8UTAY0JINKMtr44al2x)
+* [OpenRMC Charter Expansion Doc](https://docs.google.com/document/d/1qa7ihSwfe8uC0N6owTRt5RSo9ar0AbO2)
+* [OpenRMC Charter Expansion Presentation](https://docs.google.com/presentation/d/1GWm3Icw5kZCKG7qjwcLPnQzC3cVaCpWwmOoz6x9X8rI)
 * [OpenRMC Use Cases](https://docs.google.com/presentation/d/1BCNLc_A0NM_gxp0wAkZtmmU1YDzbbisg)
 * [Usage Guide for OpenRMC API v1.2](https://drive.google.com/file/d/12B9-ZUWyNGrY4GMCB-IeGncGfajY9E9q) - [Markdown source](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/tree/master/RackManager)
 * [Usage Guide for OpenRMC API v1.3](https://drive.google.com/file/d/1FgFEwGi7CJ37X7bPxClqdJSFZ7mrj2tj) - [Markdown source](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/tree/master/RackManager)
