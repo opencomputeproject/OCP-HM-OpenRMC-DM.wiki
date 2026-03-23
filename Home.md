@@ -98,6 +98,7 @@ When the subproject started in 2017, several companies contributed their rack ma
 * [Code contribution](https://github.com/opencomputeproject/Rack-Manager/tree/master/Contrib-Microsoft)
 
 # Meeting Recordings
+* Feb 24, 2026 - [Recording](hhttps://drive.google.com/file/d/1Oxiin_xoBCiiqHpYf8ArIR2OZ9QNyVU6/view) - [OpenRMC Charter Presentation](https://docs.google.com/presentation/d/1GWm3Icw5kZCKG7qjwcLPnQzC3cVaCpWwmOoz6x9X8rI)
 * Dec 9, 2025 - [Recording](https://drive.google.com/file/d/12X2fe9qbTmKG3h1XOey4ZllgkxbC7mri/view?usp=drive_link)
 * Oct 28, 2025 - [Recording](https://www.youtube.com/watch?v=pjFcyXmXeb8)
 * Sep 23, 2025 - [Recording](https://www.youtube.com/watch?v=G_lFiZx5Ixw)
