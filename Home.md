@@ -11,7 +11,7 @@ For '''Device Manager (DM)''', please refer to this Wiki: [https://www.opencompu
 ## Co-Leads
 
 * Han Wang (Meta)
-* Brian Vandecoevering (AMI)
+* Brian Vandecoevering (HPE)
 
 ## Get Involved
 
