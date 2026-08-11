@@ -49,6 +49,7 @@ Regular meetings are held on the 4th Tuesday of the month. For meeting logistics
 * [OpenRMC Use Cases](https://docs.google.com/presentation/d/1BCNLc_A0NM_gxp0wAkZtmmU1YDzbbisg)
 * [Usage Guide for OpenRMC API v1.2](https://drive.google.com/file/d/12B9-ZUWyNGrY4GMCB-IeGncGfajY9E9q) - [Markdown source](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/tree/master/RackManager)
 * [Usage Guide for OpenRMC API v1.3](https://drive.google.com/file/d/1FgFEwGi7CJ37X7bPxClqdJSFZ7mrj2tj) - [Markdown source](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/tree/master/RackManager)
+* [Redfish Aggregation Architecture Proposal](https://docs.google.com/document/d/1hIkPywmmw1IxrcoEESw1-LoCmty1Bx79Wl7egtD7Gdo)
 
 ## Open Source Repositories
 
