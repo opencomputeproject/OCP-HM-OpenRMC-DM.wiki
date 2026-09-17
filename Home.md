@@ -99,7 +99,10 @@ When the subproject started in 2017, several companies contributed their rack ma
 * [Code contribution](https://github.com/opencomputeproject/Rack-Manager/tree/master/Contrib-Microsoft)
 
 # Meeting Recordings
-* Aug 25, 2026 - [Redfish Aggregation Architecture](https://docs.google.com/document/d/1hIkPywmmw1IxrcoEESw1-LoCmty1Bx79Wl7egtD7Gdo)
+* Aug 25, 2026 - [Recording](https://www.youtube.com/watch?v=gCDeJY047Eg&list=PLAG-eekRQBSjpTZ3ivXsx4ZKkJe_mU8Kw&index=26) - [Redfish Aggregation Architecture](https://docs.google.com/document/d/1hIkPywmmw1IxrcoEESw1-LoCmty1Bx79Wl7egtD7Gdo)
+* June 23, 2026 - [Recording](https://www.youtube.com/watch?v=lHGXIWWv_dE&list=PLAG-eekRQBSjpTZ3ivXsx4ZKkJe_mU8Kw&index=25)
+* April 28, 2026 - [Recording](https://www.youtube.com/watch?v=GqkxYyN3kd8&list=PLAG-eekRQBSjpTZ3ivXsx4ZKkJe_mU8Kw&index=24)
+* March 24, 2026 - [Recording](https://www.youtube.com/watch?v=SFaKmbsxPtg&list=PLAG-eekRQBSjpTZ3ivXsx4ZKkJe_mU8Kw&index=21&t=1s)
 * Feb 24, 2026 - [Recording](https://drive.google.com/file/d/1Oxiin_xoBCiiqHpYf8ArIR2OZ9QNyVU6/view) - [OpenRMC Charter Presentation](https://docs.google.com/presentation/d/1GWm3Icw5kZCKG7qjwcLPnQzC3cVaCpWwmOoz6x9X8rI)
 * Jan 27, 2026 - Recording Missing - [AI Generated Notes](https://docs.google.com/document/d/1kayf8PxcR51rkTDxhaSfoQkrjtGasdxV_hrFF3UI1dY/edit?tab=t.0)
 * Dec 9, 2025 - [Recording](https://drive.google.com/file/d/12X2fe9qbTmKG3h1XOey4ZllgkxbC7mri/view?usp=drive_link)
