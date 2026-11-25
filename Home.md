@@ -26,7 +26,7 @@ This Project is open to the public and we welcome all those who would like to be
 
 ## Meetings
 
-regular meetings are held on the 4th Tuesday of the month. For meeting logistics, see the calendar at the bottom of the [OpenRMC-DM webpage](https://www.opencompute.org/projects/hardware-management/openrmc).
+regular meetings are held on the 4th Tuesday of the month. For meeting logistics, see the calendar at the bottom of the [OpenRMC webpage](https://www.opencompute.org/projects/hardware-management/openrmc).
 
 * [Agenda and Minutes](https://docs.google.com/document/d/1jtuQt90Z0uzcDO7hF4baM_wxUcPOchzkTd-71KqNwCE)
 * Recording of past calls are available at the bottom of this wiki page
