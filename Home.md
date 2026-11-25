@@ -1,12 +1,10 @@
 # Welcome
 
-Welcome to the OCP OpenRMC-DM Subproject. This subproject specifies the northbound manageability interface for a rack manager.
+Welcome to the OCP OpenRMC Subproject. OpenRMC, a sub-project of the OCP Hardware Management Project, defines open, interoperable management for racks in modern high-density and disaggregated data centers. Under its revised charter, rack management is no longer tied to fixed firmware on a dedicated controller: it can run as firmware, as a host application or in containers, move between hosts, and scale from a single rack to multi-rack PODs and scale-up domains. On a stable Redfish foundation, the sub-project adds standard rack policies, predictive failure analysis, AI/ML-driven optimization, security requirements for AI agents and a resilient management plane.
 
 This Project is open to the public and we welcome all those who would like to be involved.
 
 **Disclaimer**: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the [OCP Policies](http://www.opencompute.org/about/ocp-policies) page.  If you have any questions please contact OCP.
-
-For '''Device Manager (DM)''', please refer to this Wiki: [https://www.opencompute.org/w/index.php?title=Hardware_Management/Device_Manager Link]
 
 ## Co-Leads
 
@@ -17,8 +15,7 @@ For '''Device Manager (DM)''', please refer to this Wiki: [https://www.opencompu
 
 * Participate in the discussion on the mailing lists:
    * OpenRMC - OpenRMC@OCP-All.groups.io
-   * DM - OCP-HWmgt-Device-Manager@OCP-All.groups.io
-* Attend the OpenRMC-DM meetings
+* Attend the OpenRMC meetings
 * Provide feedback and comments to working documents
 * Contribute to the rack manager implementation - [DM repository](https://github.com/opencomputeproject/HWMgmt-DeviceMgr-DeviceManager)
     * Conforms to OpenRMC Profile v1.1
@@ -29,7 +26,7 @@ For '''Device Manager (DM)''', please refer to this Wiki: [https://www.opencompu
 
 ## Meetings
 
-Regular meetings are held on the 4th Tuesday of the month. For meeting logistics, see the calendar at the bottom of the [OpenRMC-DM webpage](https://www.opencompute.org/projects/openrmc-dm).
+regular meetings are held on the 4th Tuesday of the month. For meeting logistics, see the calendar at the bottom of the [OpenRMC-DM webpage](https://www.opencompute.org/projects/hardware-management/openrmc).
 
 * [Agenda and Minutes](https://docs.google.com/document/d/1jtuQt90Z0uzcDO7hF4baM_wxUcPOchzkTd-71KqNwCE)
 * Recording of past calls are available at the bottom of this wiki page
