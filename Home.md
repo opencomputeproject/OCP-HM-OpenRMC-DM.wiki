@@ -49,9 +49,9 @@ Regular meetings are held on the 4th Tuesday of the month. For meeting logistics
 * [OpenRMC Charter Expansion Presentation](https://docs.google.com/presentation/d/1GWm3Icw5kZCKG7qjwcLPnQzC3cVaCpWwmOoz6x9X8rI)
 * [OpenRMC Use Cases](https://docs.google.com/presentation/d/1BCNLc_A0NM_gxp0wAkZtmmU1YDzbbisg)
 * [Redfish Aggregation Architecture Proposal](https://docs.google.com/document/d/1hIkPywmmw1IxrcoEESw1-LoCmty1Bx79Wl7egtD7Gdo)
-* [RMS - NVidia Rack Management Service](https://drive.google.com/drive/folders/1EZq43KnB71SYSXk8_TVEKKoD0Wb2P-ma)
+* [RMS - NVidia Rack Management Service](https://drive.google.com/file/d/1OZ2WLTMBxt6A7oNvfqqfbA5r3zmAMDVV/view)
 * [Usage Guide for OpenRMC API v1.2](https://drive.google.com/file/d/12B9-ZUWyNGrY4GMCB-IeGncGfajY9E9q) - [Markdown source](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/tree/master/RackManager)
-* [Usage Guide for OpenRMC API v1.3](https://drive.google.com/drive/folders/1EZq43KnB71SYSXk8_TVEKKoD0Wb2P-ma) - [Markdown source](https://drive.google.com/file/d/1Cur0YKDeeXrNobOsQcCye6n4pKkFEaOi/view)
+* [Usage Guide for OpenRMC API v1.3](https://drive.google.com/file/d/1UrFMiblk02kpijes-32dPA828mAOu9sI/view) - [Markdown source](https://drive.google.com/file/d/1Cur0YKDeeXrNobOsQcCye6n4pKkFEaOi/view)
 
 
 ## Open Source Repositories
@@ -103,7 +103,7 @@ When the subproject started in 2017, several companies contributed their rack ma
 * [Code contribution](https://github.com/opencomputeproject/Rack-Manager/tree/master/Contrib-Microsoft)
 
 # Meeting Recordings
-* Oct 27, 2026 [Recording](https://www.youtube.com/watch?v=t0USNfy_FLE&list=PLAG-eekRQBSjpTZ3ivXsx4ZKkJe_mU8Kw&index=28) - [RMS - NVidia Rack Management Service](https://drive.google.com/drive/folders/1EZq43KnB71SYSXk8_TVEKKoD0Wb2P-ma)
+* Oct 27, 2026 [Recording](https://www.youtube.com/watch?v=t0USNfy_FLE&list=PLAG-eekRQBSjpTZ3ivXsx4ZKkJe_mU8Kw&index=28) - [RMS - NVidia Rack Management Service](https://drive.google.com/file/d/1OZ2WLTMBxt6A7oNvfqqfbA5r3zmAMDVV/view)
 * Sep 22, 2026 [Recording](https://www.youtube.com/watch?v=0ttXgFysmLk&list=PLAG-eekRQBSjpTZ3ivXsx4ZKkJe_mU8Kw&index=27)
 * Aug 25, 2026 - [Recording](https://www.youtube.com/watch?v=gCDeJY047Eg&list=PLAG-eekRQBSjpTZ3ivXsx4ZKkJe_mU8Kw&index=26) - [Redfish Aggregation Architecture](https://docs.google.com/document/d/1hIkPywmmw1IxrcoEESw1-LoCmty1Bx79Wl7egtD7Gdo)
 * June 23, 2026 - [Recording](https://www.youtube.com/watch?v=lHGXIWWv_dE&list=PLAG-eekRQBSjpTZ3ivXsx4ZKkJe_mU8Kw&index=25)
