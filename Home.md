@@ -38,6 +38,7 @@ Regular meetings are held on the 4th Tuesday of the month. For meeting logistics
 
 ## Contributions
 
+
 * Usage Guide and Requirements for OpenRMC v1.1 (2023) [link](https://www.opencompute.org/documents/openrmc-usageguide-r1-1-draft0-6-1-1-pdf)
 * Usage Guide and Requirements for OpenRMC v1.0.0 (2021) [link](https://www.opencompute.org/documents/openrmc-1-0-0-usageguide-final-b-1-pdf)
 * OpenRMC Design Specification v1.0.0 (Oct 2020) [link](https://www.opencompute.org/documents/openrmc-design-specification-v1-0-1-pdf)
@@ -47,9 +48,11 @@ Regular meetings are held on the 4th Tuesday of the month. For meeting logistics
 * [OpenRMC Charter Expansion Doc](https://docs.google.com/document/d/1qa7ihSwfe8uC0N6owTRt5RSo9ar0AbO2)
 * [OpenRMC Charter Expansion Presentation](https://docs.google.com/presentation/d/1GWm3Icw5kZCKG7qjwcLPnQzC3cVaCpWwmOoz6x9X8rI)
 * [OpenRMC Use Cases](https://docs.google.com/presentation/d/1BCNLc_A0NM_gxp0wAkZtmmU1YDzbbisg)
-* [Usage Guide for OpenRMC API v1.2](https://drive.google.com/file/d/12B9-ZUWyNGrY4GMCB-IeGncGfajY9E9q) - [Markdown source](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/tree/master/RackManager)
-* [Usage Guide for OpenRMC API v1.3](https://drive.google.com/file/d/1FgFEwGi7CJ37X7bPxClqdJSFZ7mrj2tj) - [Markdown source](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/tree/master/RackManager)
 * [Redfish Aggregation Architecture Proposal](https://docs.google.com/document/d/1hIkPywmmw1IxrcoEESw1-LoCmty1Bx79Wl7egtD7Gdo)
+* [RMS - NVidia Rack Management Service](https://drive.google.com/drive/folders/1EZq43KnB71SYSXk8_TVEKKoD0Wb2P-ma)
+* [Usage Guide for OpenRMC API v1.2](https://drive.google.com/file/d/12B9-ZUWyNGrY4GMCB-IeGncGfajY9E9q) - [Markdown source](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/tree/master/RackManager)
+* [Usage Guide for OpenRMC API v1.3](https://drive.google.com/drive/folders/1EZq43KnB71SYSXk8_TVEKKoD0Wb2P-ma) - [Markdown source](https://drive.google.com/file/d/1Cur0YKDeeXrNobOsQcCye6n4pKkFEaOi/view)
+
 
 ## Open Source Repositories
 
@@ -76,6 +79,7 @@ Regular meetings are held on the 4th Tuesday of the month. For meeting logistics
 * [Inspur RMC Solution Facilitates Datacenter Management"](https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/d0853afde562b53c96929e6fd5a260e3bd7a422f.pdf) - 2019 OCP Regional Summit
 * [OpenRMC project overview presentation](https://drive.google.com/file/d/1XTMYmLzXj3NvupEOvqqKS4W2lZ9udyOe) - 2019
 
+
 # Company Contributions
 
 When the subproject started in 2017, several companies contributed their rack manager implementations.  These contributions are recognized below.
@@ -99,6 +103,8 @@ When the subproject started in 2017, several companies contributed their rack ma
 * [Code contribution](https://github.com/opencomputeproject/Rack-Manager/tree/master/Contrib-Microsoft)
 
 # Meeting Recordings
+* Oct 27, 2026 [Recording](https://www.youtube.com/watch?v=t0USNfy_FLE&list=PLAG-eekRQBSjpTZ3ivXsx4ZKkJe_mU8Kw&index=28) - [RMS - NVidia Rack Management Service](https://drive.google.com/drive/folders/1EZq43KnB71SYSXk8_TVEKKoD0Wb2P-ma)
+* Sep 22, 2026 [Recording](https://www.youtube.com/watch?v=0ttXgFysmLk&list=PLAG-eekRQBSjpTZ3ivXsx4ZKkJe_mU8Kw&index=27)
 * Aug 25, 2026 - [Recording](https://www.youtube.com/watch?v=gCDeJY047Eg&list=PLAG-eekRQBSjpTZ3ivXsx4ZKkJe_mU8Kw&index=26) - [Redfish Aggregation Architecture](https://docs.google.com/document/d/1hIkPywmmw1IxrcoEESw1-LoCmty1Bx79Wl7egtD7Gdo)
 * June 23, 2026 - [Recording](https://www.youtube.com/watch?v=lHGXIWWv_dE&list=PLAG-eekRQBSjpTZ3ivXsx4ZKkJe_mU8Kw&index=25)
 * April 28, 2026 - [Recording](https://www.youtube.com/watch?v=GqkxYyN3kd8&list=PLAG-eekRQBSjpTZ3ivXsx4ZKkJe_mU8Kw&index=24)
